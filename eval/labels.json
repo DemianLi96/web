@@ -1,0 +1,1803 @@
+[
+  {
+    "id": "FB001",
+    "file": "001-red-minimal-dress-cotton-evening-striped.png",
+    "source": "Project-generated CC0 synthetic fixture",
+    "expected": {
+      "garment_type": [
+        "Dress"
+      ],
+      "style": [
+        "Minimal"
+      ],
+      "material": [
+        "Cotton"
+      ],
+      "color_palette": [
+        "Red"
+      ],
+      "pattern": [
+        "Striped"
+      ],
+      "occasion": [
+        "Evening"
+      ],
+      "location_context": {
+        "continent": "Europe",
+        "country": "France",
+        "city": "Paris"
+      }
+    }
+  },
+  {
+    "id": "FB002",
+    "file": "002-blue-streetwear-dress-denim-workwear-solid.png",
+    "source": "Project-generated CC0 synthetic fixture",
+    "expected": {
+      "garment_type": [
+        "Dress"
+      ],
+      "style": [
+        "Streetwear"
+      ],
+      "material": [
+        "Denim"
+      ],
+      "color_palette": [
+        "Blue"
+      ],
+      "pattern": [
+        "Solid"
+      ],
+      "occasion": [
+        "Workwear"
+      ],
+      "location_context": {
+        "continent": "Asia",
+        "country": "Japan",
+        "city": "Tokyo"
+      }
+    }
+  },
+  {
+    "id": "FB003",
+    "file": "003-green-tailored-dress-wool-travel-solid.png",
+    "source": "Project-generated CC0 synthetic fixture",
+    "expected": {
+      "garment_type": [
+        "Dress"
+      ],
+      "style": [
+        "Tailored"
+      ],
+      "material": [
+        "Wool"
+      ],
+      "color_palette": [
+        "Green"
+      ],
+      "pattern": [
+        "Solid"
+      ],
+      "occasion": [
+        "Travel"
+      ],
+      "location_context": {
+        "continent": "Africa",
+        "country": "Nigeria",
+        "city": "Lagos"
+      }
+    }
+  },
+  {
+    "id": "FB004",
+    "file": "004-black-romantic-dress-silk-everyday-striped.png",
+    "source": "Project-generated CC0 synthetic fixture",
+    "expected": {
+      "garment_type": [
+        "Dress"
+      ],
+      "style": [
+        "Romantic"
+      ],
+      "material": [
+        "Silk"
+      ],
+      "color_palette": [
+        "Black"
+      ],
+      "pattern": [
+        "Striped"
+      ],
+      "occasion": [
+        "Everyday"
+      ],
+      "location_context": {
+        "continent": "North America",
+        "country": "United States",
+        "city": "New York"
+      }
+    }
+  },
+  {
+    "id": "FB005",
+    "file": "005-cream-utility-dress-linen-occasion-solid.png",
+    "source": "Project-generated CC0 synthetic fixture",
+    "expected": {
+      "garment_type": [
+        "Dress"
+      ],
+      "style": [
+        "Utility"
+      ],
+      "material": [
+        "Linen"
+      ],
+      "color_palette": [
+        "Cream"
+      ],
+      "pattern": [
+        "Solid"
+      ],
+      "occasion": [
+        "Occasion"
+      ],
+      "location_context": {
+        "continent": "Europe",
+        "country": "Italy",
+        "city": "Milan"
+      }
+    }
+  },
+  {
+    "id": "FB006",
+    "file": "006-pink-artisanal-dress-leather-evening-solid.png",
+    "source": "Project-generated CC0 synthetic fixture",
+    "expected": {
+      "garment_type": [
+        "Dress"
+      ],
+      "style": [
+        "Artisanal"
+      ],
+      "material": [
+        "Leather"
+      ],
+      "color_palette": [
+        "Pink"
+      ],
+      "pattern": [
+        "Solid"
+      ],
+      "occasion": [
+        "Evening"
+      ],
+      "location_context": {
+        "continent": "South America",
+        "country": "Brazil",
+        "city": "São Paulo"
+      }
+    }
+  },
+  {
+    "id": "FB007",
+    "file": "007-orange-minimal-dress-cotton-workwear-striped.png",
+    "source": "Project-generated CC0 synthetic fixture",
+    "expected": {
+      "garment_type": [
+        "Dress"
+      ],
+      "style": [
+        "Minimal"
+      ],
+      "material": [
+        "Cotton"
+      ],
+      "color_palette": [
+        "Orange"
+      ],
+      "pattern": [
+        "Striped"
+      ],
+      "occasion": [
+        "Workwear"
+      ],
+      "location_context": {
+        "continent": "Europe",
+        "country": "France",
+        "city": "Paris"
+      }
+    }
+  },
+  {
+    "id": "FB008",
+    "file": "008-purple-streetwear-dress-denim-travel-solid.png",
+    "source": "Project-generated CC0 synthetic fixture",
+    "expected": {
+      "garment_type": [
+        "Dress"
+      ],
+      "style": [
+        "Streetwear"
+      ],
+      "material": [
+        "Denim"
+      ],
+      "color_palette": [
+        "Purple"
+      ],
+      "pattern": [
+        "Solid"
+      ],
+      "occasion": [
+        "Travel"
+      ],
+      "location_context": {
+        "continent": "Asia",
+        "country": "Japan",
+        "city": "Tokyo"
+      }
+    }
+  },
+  {
+    "id": "FB009",
+    "file": "009-yellow-tailored-dress-wool-everyday-solid.png",
+    "source": "Project-generated CC0 synthetic fixture",
+    "expected": {
+      "garment_type": [
+        "Dress"
+      ],
+      "style": [
+        "Tailored"
+      ],
+      "material": [
+        "Wool"
+      ],
+      "color_palette": [
+        "Yellow"
+      ],
+      "pattern": [
+        "Solid"
+      ],
+      "occasion": [
+        "Everyday"
+      ],
+      "location_context": {
+        "continent": "Africa",
+        "country": "Nigeria",
+        "city": "Lagos"
+      }
+    }
+  },
+  {
+    "id": "FB010",
+    "file": "010-navy-romantic-dress-silk-occasion-striped.png",
+    "source": "Project-generated CC0 synthetic fixture",
+    "expected": {
+      "garment_type": [
+        "Dress"
+      ],
+      "style": [
+        "Romantic"
+      ],
+      "material": [
+        "Silk"
+      ],
+      "color_palette": [
+        "Navy"
+      ],
+      "pattern": [
+        "Striped"
+      ],
+      "occasion": [
+        "Occasion"
+      ],
+      "location_context": {
+        "continent": "North America",
+        "country": "United States",
+        "city": "New York"
+      }
+    }
+  },
+  {
+    "id": "FB011",
+    "file": "011-red-streetwear-jacket-wool-everyday-striped.png",
+    "source": "Project-generated CC0 synthetic fixture",
+    "expected": {
+      "garment_type": [
+        "Jacket"
+      ],
+      "style": [
+        "Streetwear"
+      ],
+      "material": [
+        "Wool"
+      ],
+      "color_palette": [
+        "Red"
+      ],
+      "pattern": [
+        "Striped"
+      ],
+      "occasion": [
+        "Everyday"
+      ],
+      "location_context": {
+        "continent": "Asia",
+        "country": "Japan",
+        "city": "Tokyo"
+      }
+    }
+  },
+  {
+    "id": "FB012",
+    "file": "012-blue-tailored-jacket-silk-occasion-solid.png",
+    "source": "Project-generated CC0 synthetic fixture",
+    "expected": {
+      "garment_type": [
+        "Jacket"
+      ],
+      "style": [
+        "Tailored"
+      ],
+      "material": [
+        "Silk"
+      ],
+      "color_palette": [
+        "Blue"
+      ],
+      "pattern": [
+        "Solid"
+      ],
+      "occasion": [
+        "Occasion"
+      ],
+      "location_context": {
+        "continent": "Africa",
+        "country": "Nigeria",
+        "city": "Lagos"
+      }
+    }
+  },
+  {
+    "id": "FB013",
+    "file": "013-green-romantic-jacket-linen-evening-solid.png",
+    "source": "Project-generated CC0 synthetic fixture",
+    "expected": {
+      "garment_type": [
+        "Jacket"
+      ],
+      "style": [
+        "Romantic"
+      ],
+      "material": [
+        "Linen"
+      ],
+      "color_palette": [
+        "Green"
+      ],
+      "pattern": [
+        "Solid"
+      ],
+      "occasion": [
+        "Evening"
+      ],
+      "location_context": {
+        "continent": "North America",
+        "country": "United States",
+        "city": "New York"
+      }
+    }
+  },
+  {
+    "id": "FB014",
+    "file": "014-black-utility-jacket-leather-workwear-striped.png",
+    "source": "Project-generated CC0 synthetic fixture",
+    "expected": {
+      "garment_type": [
+        "Jacket"
+      ],
+      "style": [
+        "Utility"
+      ],
+      "material": [
+        "Leather"
+      ],
+      "color_palette": [
+        "Black"
+      ],
+      "pattern": [
+        "Striped"
+      ],
+      "occasion": [
+        "Workwear"
+      ],
+      "location_context": {
+        "continent": "Europe",
+        "country": "Italy",
+        "city": "Milan"
+      }
+    }
+  },
+  {
+    "id": "FB015",
+    "file": "015-cream-artisanal-jacket-cotton-travel-solid.png",
+    "source": "Project-generated CC0 synthetic fixture",
+    "expected": {
+      "garment_type": [
+        "Jacket"
+      ],
+      "style": [
+        "Artisanal"
+      ],
+      "material": [
+        "Cotton"
+      ],
+      "color_palette": [
+        "Cream"
+      ],
+      "pattern": [
+        "Solid"
+      ],
+      "occasion": [
+        "Travel"
+      ],
+      "location_context": {
+        "continent": "South America",
+        "country": "Brazil",
+        "city": "São Paulo"
+      }
+    }
+  },
+  {
+    "id": "FB016",
+    "file": "016-pink-minimal-jacket-denim-everyday-solid.png",
+    "source": "Project-generated CC0 synthetic fixture",
+    "expected": {
+      "garment_type": [
+        "Jacket"
+      ],
+      "style": [
+        "Minimal"
+      ],
+      "material": [
+        "Denim"
+      ],
+      "color_palette": [
+        "Pink"
+      ],
+      "pattern": [
+        "Solid"
+      ],
+      "occasion": [
+        "Everyday"
+      ],
+      "location_context": {
+        "continent": "Europe",
+        "country": "France",
+        "city": "Paris"
+      }
+    }
+  },
+  {
+    "id": "FB017",
+    "file": "017-orange-streetwear-jacket-wool-occasion-striped.png",
+    "source": "Project-generated CC0 synthetic fixture",
+    "expected": {
+      "garment_type": [
+        "Jacket"
+      ],
+      "style": [
+        "Streetwear"
+      ],
+      "material": [
+        "Wool"
+      ],
+      "color_palette": [
+        "Orange"
+      ],
+      "pattern": [
+        "Striped"
+      ],
+      "occasion": [
+        "Occasion"
+      ],
+      "location_context": {
+        "continent": "Asia",
+        "country": "Japan",
+        "city": "Tokyo"
+      }
+    }
+  },
+  {
+    "id": "FB018",
+    "file": "018-purple-tailored-jacket-silk-evening-solid.png",
+    "source": "Project-generated CC0 synthetic fixture",
+    "expected": {
+      "garment_type": [
+        "Jacket"
+      ],
+      "style": [
+        "Tailored"
+      ],
+      "material": [
+        "Silk"
+      ],
+      "color_palette": [
+        "Purple"
+      ],
+      "pattern": [
+        "Solid"
+      ],
+      "occasion": [
+        "Evening"
+      ],
+      "location_context": {
+        "continent": "Africa",
+        "country": "Nigeria",
+        "city": "Lagos"
+      }
+    }
+  },
+  {
+    "id": "FB019",
+    "file": "019-yellow-romantic-jacket-linen-workwear-solid.png",
+    "source": "Project-generated CC0 synthetic fixture",
+    "expected": {
+      "garment_type": [
+        "Jacket"
+      ],
+      "style": [
+        "Romantic"
+      ],
+      "material": [
+        "Linen"
+      ],
+      "color_palette": [
+        "Yellow"
+      ],
+      "pattern": [
+        "Solid"
+      ],
+      "occasion": [
+        "Workwear"
+      ],
+      "location_context": {
+        "continent": "North America",
+        "country": "United States",
+        "city": "New York"
+      }
+    }
+  },
+  {
+    "id": "FB020",
+    "file": "020-navy-utility-jacket-leather-travel-striped.png",
+    "source": "Project-generated CC0 synthetic fixture",
+    "expected": {
+      "garment_type": [
+        "Jacket"
+      ],
+      "style": [
+        "Utility"
+      ],
+      "material": [
+        "Leather"
+      ],
+      "color_palette": [
+        "Navy"
+      ],
+      "pattern": [
+        "Striped"
+      ],
+      "occasion": [
+        "Travel"
+      ],
+      "location_context": {
+        "continent": "Europe",
+        "country": "Italy",
+        "city": "Milan"
+      }
+    }
+  },
+  {
+    "id": "FB021",
+    "file": "021-red-tailored-coat-linen-workwear-striped.png",
+    "source": "Project-generated CC0 synthetic fixture",
+    "expected": {
+      "garment_type": [
+        "Coat"
+      ],
+      "style": [
+        "Tailored"
+      ],
+      "material": [
+        "Linen"
+      ],
+      "color_palette": [
+        "Red"
+      ],
+      "pattern": [
+        "Striped"
+      ],
+      "occasion": [
+        "Workwear"
+      ],
+      "location_context": {
+        "continent": "Africa",
+        "country": "Nigeria",
+        "city": "Lagos"
+      }
+    }
+  },
+  {
+    "id": "FB022",
+    "file": "022-blue-romantic-coat-leather-travel-solid.png",
+    "source": "Project-generated CC0 synthetic fixture",
+    "expected": {
+      "garment_type": [
+        "Coat"
+      ],
+      "style": [
+        "Romantic"
+      ],
+      "material": [
+        "Leather"
+      ],
+      "color_palette": [
+        "Blue"
+      ],
+      "pattern": [
+        "Solid"
+      ],
+      "occasion": [
+        "Travel"
+      ],
+      "location_context": {
+        "continent": "North America",
+        "country": "United States",
+        "city": "New York"
+      }
+    }
+  },
+  {
+    "id": "FB023",
+    "file": "023-green-utility-coat-cotton-everyday-solid.png",
+    "source": "Project-generated CC0 synthetic fixture",
+    "expected": {
+      "garment_type": [
+        "Coat"
+      ],
+      "style": [
+        "Utility"
+      ],
+      "material": [
+        "Cotton"
+      ],
+      "color_palette": [
+        "Green"
+      ],
+      "pattern": [
+        "Solid"
+      ],
+      "occasion": [
+        "Everyday"
+      ],
+      "location_context": {
+        "continent": "Europe",
+        "country": "Italy",
+        "city": "Milan"
+      }
+    }
+  },
+  {
+    "id": "FB024",
+    "file": "024-black-artisanal-coat-denim-occasion-striped.png",
+    "source": "Project-generated CC0 synthetic fixture",
+    "expected": {
+      "garment_type": [
+        "Coat"
+      ],
+      "style": [
+        "Artisanal"
+      ],
+      "material": [
+        "Denim"
+      ],
+      "color_palette": [
+        "Black"
+      ],
+      "pattern": [
+        "Striped"
+      ],
+      "occasion": [
+        "Occasion"
+      ],
+      "location_context": {
+        "continent": "South America",
+        "country": "Brazil",
+        "city": "São Paulo"
+      }
+    }
+  },
+  {
+    "id": "FB025",
+    "file": "025-cream-minimal-coat-wool-evening-solid.png",
+    "source": "Project-generated CC0 synthetic fixture",
+    "expected": {
+      "garment_type": [
+        "Coat"
+      ],
+      "style": [
+        "Minimal"
+      ],
+      "material": [
+        "Wool"
+      ],
+      "color_palette": [
+        "Cream"
+      ],
+      "pattern": [
+        "Solid"
+      ],
+      "occasion": [
+        "Evening"
+      ],
+      "location_context": {
+        "continent": "Europe",
+        "country": "France",
+        "city": "Paris"
+      }
+    }
+  },
+  {
+    "id": "FB026",
+    "file": "026-pink-streetwear-coat-silk-workwear-solid.png",
+    "source": "Project-generated CC0 synthetic fixture",
+    "expected": {
+      "garment_type": [
+        "Coat"
+      ],
+      "style": [
+        "Streetwear"
+      ],
+      "material": [
+        "Silk"
+      ],
+      "color_palette": [
+        "Pink"
+      ],
+      "pattern": [
+        "Solid"
+      ],
+      "occasion": [
+        "Workwear"
+      ],
+      "location_context": {
+        "continent": "Asia",
+        "country": "Japan",
+        "city": "Tokyo"
+      }
+    }
+  },
+  {
+    "id": "FB027",
+    "file": "027-orange-tailored-coat-linen-travel-striped.png",
+    "source": "Project-generated CC0 synthetic fixture",
+    "expected": {
+      "garment_type": [
+        "Coat"
+      ],
+      "style": [
+        "Tailored"
+      ],
+      "material": [
+        "Linen"
+      ],
+      "color_palette": [
+        "Orange"
+      ],
+      "pattern": [
+        "Striped"
+      ],
+      "occasion": [
+        "Travel"
+      ],
+      "location_context": {
+        "continent": "Africa",
+        "country": "Nigeria",
+        "city": "Lagos"
+      }
+    }
+  },
+  {
+    "id": "FB028",
+    "file": "028-purple-romantic-coat-leather-everyday-solid.png",
+    "source": "Project-generated CC0 synthetic fixture",
+    "expected": {
+      "garment_type": [
+        "Coat"
+      ],
+      "style": [
+        "Romantic"
+      ],
+      "material": [
+        "Leather"
+      ],
+      "color_palette": [
+        "Purple"
+      ],
+      "pattern": [
+        "Solid"
+      ],
+      "occasion": [
+        "Everyday"
+      ],
+      "location_context": {
+        "continent": "North America",
+        "country": "United States",
+        "city": "New York"
+      }
+    }
+  },
+  {
+    "id": "FB029",
+    "file": "029-yellow-utility-coat-cotton-occasion-solid.png",
+    "source": "Project-generated CC0 synthetic fixture",
+    "expected": {
+      "garment_type": [
+        "Coat"
+      ],
+      "style": [
+        "Utility"
+      ],
+      "material": [
+        "Cotton"
+      ],
+      "color_palette": [
+        "Yellow"
+      ],
+      "pattern": [
+        "Solid"
+      ],
+      "occasion": [
+        "Occasion"
+      ],
+      "location_context": {
+        "continent": "Europe",
+        "country": "Italy",
+        "city": "Milan"
+      }
+    }
+  },
+  {
+    "id": "FB030",
+    "file": "030-navy-artisanal-coat-denim-evening-striped.png",
+    "source": "Project-generated CC0 synthetic fixture",
+    "expected": {
+      "garment_type": [
+        "Coat"
+      ],
+      "style": [
+        "Artisanal"
+      ],
+      "material": [
+        "Denim"
+      ],
+      "color_palette": [
+        "Navy"
+      ],
+      "pattern": [
+        "Striped"
+      ],
+      "occasion": [
+        "Evening"
+      ],
+      "location_context": {
+        "continent": "South America",
+        "country": "Brazil",
+        "city": "São Paulo"
+      }
+    }
+  },
+  {
+    "id": "FB031",
+    "file": "031-red-romantic-shirt-cotton-occasion-striped.png",
+    "source": "Project-generated CC0 synthetic fixture",
+    "expected": {
+      "garment_type": [
+        "Shirt"
+      ],
+      "style": [
+        "Romantic"
+      ],
+      "material": [
+        "Cotton"
+      ],
+      "color_palette": [
+        "Red"
+      ],
+      "pattern": [
+        "Striped"
+      ],
+      "occasion": [
+        "Occasion"
+      ],
+      "location_context": {
+        "continent": "North America",
+        "country": "United States",
+        "city": "New York"
+      }
+    }
+  },
+  {
+    "id": "FB032",
+    "file": "032-blue-utility-shirt-denim-evening-solid.png",
+    "source": "Project-generated CC0 synthetic fixture",
+    "expected": {
+      "garment_type": [
+        "Shirt"
+      ],
+      "style": [
+        "Utility"
+      ],
+      "material": [
+        "Denim"
+      ],
+      "color_palette": [
+        "Blue"
+      ],
+      "pattern": [
+        "Solid"
+      ],
+      "occasion": [
+        "Evening"
+      ],
+      "location_context": {
+        "continent": "Europe",
+        "country": "Italy",
+        "city": "Milan"
+      }
+    }
+  },
+  {
+    "id": "FB033",
+    "file": "033-green-artisanal-shirt-wool-workwear-solid.png",
+    "source": "Project-generated CC0 synthetic fixture",
+    "expected": {
+      "garment_type": [
+        "Shirt"
+      ],
+      "style": [
+        "Artisanal"
+      ],
+      "material": [
+        "Wool"
+      ],
+      "color_palette": [
+        "Green"
+      ],
+      "pattern": [
+        "Solid"
+      ],
+      "occasion": [
+        "Workwear"
+      ],
+      "location_context": {
+        "continent": "South America",
+        "country": "Brazil",
+        "city": "São Paulo"
+      }
+    }
+  },
+  {
+    "id": "FB034",
+    "file": "034-black-minimal-shirt-silk-travel-striped.png",
+    "source": "Project-generated CC0 synthetic fixture",
+    "expected": {
+      "garment_type": [
+        "Shirt"
+      ],
+      "style": [
+        "Minimal"
+      ],
+      "material": [
+        "Silk"
+      ],
+      "color_palette": [
+        "Black"
+      ],
+      "pattern": [
+        "Striped"
+      ],
+      "occasion": [
+        "Travel"
+      ],
+      "location_context": {
+        "continent": "Europe",
+        "country": "France",
+        "city": "Paris"
+      }
+    }
+  },
+  {
+    "id": "FB035",
+    "file": "035-cream-streetwear-shirt-linen-everyday-solid.png",
+    "source": "Project-generated CC0 synthetic fixture",
+    "expected": {
+      "garment_type": [
+        "Shirt"
+      ],
+      "style": [
+        "Streetwear"
+      ],
+      "material": [
+        "Linen"
+      ],
+      "color_palette": [
+        "Cream"
+      ],
+      "pattern": [
+        "Solid"
+      ],
+      "occasion": [
+        "Everyday"
+      ],
+      "location_context": {
+        "continent": "Asia",
+        "country": "Japan",
+        "city": "Tokyo"
+      }
+    }
+  },
+  {
+    "id": "FB036",
+    "file": "036-pink-tailored-shirt-leather-occasion-solid.png",
+    "source": "Project-generated CC0 synthetic fixture",
+    "expected": {
+      "garment_type": [
+        "Shirt"
+      ],
+      "style": [
+        "Tailored"
+      ],
+      "material": [
+        "Leather"
+      ],
+      "color_palette": [
+        "Pink"
+      ],
+      "pattern": [
+        "Solid"
+      ],
+      "occasion": [
+        "Occasion"
+      ],
+      "location_context": {
+        "continent": "Africa",
+        "country": "Nigeria",
+        "city": "Lagos"
+      }
+    }
+  },
+  {
+    "id": "FB037",
+    "file": "037-orange-romantic-shirt-cotton-evening-striped.png",
+    "source": "Project-generated CC0 synthetic fixture",
+    "expected": {
+      "garment_type": [
+        "Shirt"
+      ],
+      "style": [
+        "Romantic"
+      ],
+      "material": [
+        "Cotton"
+      ],
+      "color_palette": [
+        "Orange"
+      ],
+      "pattern": [
+        "Striped"
+      ],
+      "occasion": [
+        "Evening"
+      ],
+      "location_context": {
+        "continent": "North America",
+        "country": "United States",
+        "city": "New York"
+      }
+    }
+  },
+  {
+    "id": "FB038",
+    "file": "038-purple-utility-shirt-denim-workwear-solid.png",
+    "source": "Project-generated CC0 synthetic fixture",
+    "expected": {
+      "garment_type": [
+        "Shirt"
+      ],
+      "style": [
+        "Utility"
+      ],
+      "material": [
+        "Denim"
+      ],
+      "color_palette": [
+        "Purple"
+      ],
+      "pattern": [
+        "Solid"
+      ],
+      "occasion": [
+        "Workwear"
+      ],
+      "location_context": {
+        "continent": "Europe",
+        "country": "Italy",
+        "city": "Milan"
+      }
+    }
+  },
+  {
+    "id": "FB039",
+    "file": "039-yellow-artisanal-shirt-wool-travel-solid.png",
+    "source": "Project-generated CC0 synthetic fixture",
+    "expected": {
+      "garment_type": [
+        "Shirt"
+      ],
+      "style": [
+        "Artisanal"
+      ],
+      "material": [
+        "Wool"
+      ],
+      "color_palette": [
+        "Yellow"
+      ],
+      "pattern": [
+        "Solid"
+      ],
+      "occasion": [
+        "Travel"
+      ],
+      "location_context": {
+        "continent": "South America",
+        "country": "Brazil",
+        "city": "São Paulo"
+      }
+    }
+  },
+  {
+    "id": "FB040",
+    "file": "040-navy-minimal-shirt-silk-everyday-striped.png",
+    "source": "Project-generated CC0 synthetic fixture",
+    "expected": {
+      "garment_type": [
+        "Shirt"
+      ],
+      "style": [
+        "Minimal"
+      ],
+      "material": [
+        "Silk"
+      ],
+      "color_palette": [
+        "Navy"
+      ],
+      "pattern": [
+        "Striped"
+      ],
+      "occasion": [
+        "Everyday"
+      ],
+      "location_context": {
+        "continent": "Europe",
+        "country": "France",
+        "city": "Paris"
+      }
+    }
+  },
+  {
+    "id": "FB041",
+    "file": "041-red-utility-skirt-wool-travel-striped.png",
+    "source": "Project-generated CC0 synthetic fixture",
+    "expected": {
+      "garment_type": [
+        "Skirt"
+      ],
+      "style": [
+        "Utility"
+      ],
+      "material": [
+        "Wool"
+      ],
+      "color_palette": [
+        "Red"
+      ],
+      "pattern": [
+        "Striped"
+      ],
+      "occasion": [
+        "Travel"
+      ],
+      "location_context": {
+        "continent": "Europe",
+        "country": "Italy",
+        "city": "Milan"
+      }
+    }
+  },
+  {
+    "id": "FB042",
+    "file": "042-blue-artisanal-skirt-silk-everyday-solid.png",
+    "source": "Project-generated CC0 synthetic fixture",
+    "expected": {
+      "garment_type": [
+        "Skirt"
+      ],
+      "style": [
+        "Artisanal"
+      ],
+      "material": [
+        "Silk"
+      ],
+      "color_palette": [
+        "Blue"
+      ],
+      "pattern": [
+        "Solid"
+      ],
+      "occasion": [
+        "Everyday"
+      ],
+      "location_context": {
+        "continent": "South America",
+        "country": "Brazil",
+        "city": "São Paulo"
+      }
+    }
+  },
+  {
+    "id": "FB043",
+    "file": "043-green-minimal-skirt-linen-occasion-solid.png",
+    "source": "Project-generated CC0 synthetic fixture",
+    "expected": {
+      "garment_type": [
+        "Skirt"
+      ],
+      "style": [
+        "Minimal"
+      ],
+      "material": [
+        "Linen"
+      ],
+      "color_palette": [
+        "Green"
+      ],
+      "pattern": [
+        "Solid"
+      ],
+      "occasion": [
+        "Occasion"
+      ],
+      "location_context": {
+        "continent": "Europe",
+        "country": "France",
+        "city": "Paris"
+      }
+    }
+  },
+  {
+    "id": "FB044",
+    "file": "044-black-streetwear-skirt-leather-evening-striped.png",
+    "source": "Project-generated CC0 synthetic fixture",
+    "expected": {
+      "garment_type": [
+        "Skirt"
+      ],
+      "style": [
+        "Streetwear"
+      ],
+      "material": [
+        "Leather"
+      ],
+      "color_palette": [
+        "Black"
+      ],
+      "pattern": [
+        "Striped"
+      ],
+      "occasion": [
+        "Evening"
+      ],
+      "location_context": {
+        "continent": "Asia",
+        "country": "Japan",
+        "city": "Tokyo"
+      }
+    }
+  },
+  {
+    "id": "FB045",
+    "file": "045-cream-tailored-skirt-cotton-workwear-solid.png",
+    "source": "Project-generated CC0 synthetic fixture",
+    "expected": {
+      "garment_type": [
+        "Skirt"
+      ],
+      "style": [
+        "Tailored"
+      ],
+      "material": [
+        "Cotton"
+      ],
+      "color_palette": [
+        "Cream"
+      ],
+      "pattern": [
+        "Solid"
+      ],
+      "occasion": [
+        "Workwear"
+      ],
+      "location_context": {
+        "continent": "Africa",
+        "country": "Nigeria",
+        "city": "Lagos"
+      }
+    }
+  },
+  {
+    "id": "FB046",
+    "file": "046-pink-romantic-skirt-denim-travel-solid.png",
+    "source": "Project-generated CC0 synthetic fixture",
+    "expected": {
+      "garment_type": [
+        "Skirt"
+      ],
+      "style": [
+        "Romantic"
+      ],
+      "material": [
+        "Denim"
+      ],
+      "color_palette": [
+        "Pink"
+      ],
+      "pattern": [
+        "Solid"
+      ],
+      "occasion": [
+        "Travel"
+      ],
+      "location_context": {
+        "continent": "North America",
+        "country": "United States",
+        "city": "New York"
+      }
+    }
+  },
+  {
+    "id": "FB047",
+    "file": "047-orange-utility-skirt-wool-everyday-striped.png",
+    "source": "Project-generated CC0 synthetic fixture",
+    "expected": {
+      "garment_type": [
+        "Skirt"
+      ],
+      "style": [
+        "Utility"
+      ],
+      "material": [
+        "Wool"
+      ],
+      "color_palette": [
+        "Orange"
+      ],
+      "pattern": [
+        "Striped"
+      ],
+      "occasion": [
+        "Everyday"
+      ],
+      "location_context": {
+        "continent": "Europe",
+        "country": "Italy",
+        "city": "Milan"
+      }
+    }
+  },
+  {
+    "id": "FB048",
+    "file": "048-purple-artisanal-skirt-silk-occasion-solid.png",
+    "source": "Project-generated CC0 synthetic fixture",
+    "expected": {
+      "garment_type": [
+        "Skirt"
+      ],
+      "style": [
+        "Artisanal"
+      ],
+      "material": [
+        "Silk"
+      ],
+      "color_palette": [
+        "Purple"
+      ],
+      "pattern": [
+        "Solid"
+      ],
+      "occasion": [
+        "Occasion"
+      ],
+      "location_context": {
+        "continent": "South America",
+        "country": "Brazil",
+        "city": "São Paulo"
+      }
+    }
+  },
+  {
+    "id": "FB049",
+    "file": "049-yellow-minimal-skirt-linen-evening-solid.png",
+    "source": "Project-generated CC0 synthetic fixture",
+    "expected": {
+      "garment_type": [
+        "Skirt"
+      ],
+      "style": [
+        "Minimal"
+      ],
+      "material": [
+        "Linen"
+      ],
+      "color_palette": [
+        "Yellow"
+      ],
+      "pattern": [
+        "Solid"
+      ],
+      "occasion": [
+        "Evening"
+      ],
+      "location_context": {
+        "continent": "Europe",
+        "country": "France",
+        "city": "Paris"
+      }
+    }
+  },
+  {
+    "id": "FB050",
+    "file": "050-navy-streetwear-skirt-leather-workwear-striped.png",
+    "source": "Project-generated CC0 synthetic fixture",
+    "expected": {
+      "garment_type": [
+        "Skirt"
+      ],
+      "style": [
+        "Streetwear"
+      ],
+      "material": [
+        "Leather"
+      ],
+      "color_palette": [
+        "Navy"
+      ],
+      "pattern": [
+        "Striped"
+      ],
+      "occasion": [
+        "Workwear"
+      ],
+      "location_context": {
+        "continent": "Asia",
+        "country": "Japan",
+        "city": "Tokyo"
+      }
+    }
+  },
+  {
+    "id": "FB051",
+    "file": "051-red-artisanal-trousers-linen-evening-striped.png",
+    "source": "Project-generated CC0 synthetic fixture",
+    "expected": {
+      "garment_type": [
+        "Trousers"
+      ],
+      "style": [
+        "Artisanal"
+      ],
+      "material": [
+        "Linen"
+      ],
+      "color_palette": [
+        "Red"
+      ],
+      "pattern": [
+        "Striped"
+      ],
+      "occasion": [
+        "Evening"
+      ],
+      "location_context": {
+        "continent": "South America",
+        "country": "Brazil",
+        "city": "São Paulo"
+      }
+    }
+  },
+  {
+    "id": "FB052",
+    "file": "052-blue-minimal-trousers-leather-workwear-solid.png",
+    "source": "Project-generated CC0 synthetic fixture",
+    "expected": {
+      "garment_type": [
+        "Trousers"
+      ],
+      "style": [
+        "Minimal"
+      ],
+      "material": [
+        "Leather"
+      ],
+      "color_palette": [
+        "Blue"
+      ],
+      "pattern": [
+        "Solid"
+      ],
+      "occasion": [
+        "Workwear"
+      ],
+      "location_context": {
+        "continent": "Europe",
+        "country": "France",
+        "city": "Paris"
+      }
+    }
+  },
+  {
+    "id": "FB053",
+    "file": "053-green-streetwear-trousers-cotton-travel-solid.png",
+    "source": "Project-generated CC0 synthetic fixture",
+    "expected": {
+      "garment_type": [
+        "Trousers"
+      ],
+      "style": [
+        "Streetwear"
+      ],
+      "material": [
+        "Cotton"
+      ],
+      "color_palette": [
+        "Green"
+      ],
+      "pattern": [
+        "Solid"
+      ],
+      "occasion": [
+        "Travel"
+      ],
+      "location_context": {
+        "continent": "Asia",
+        "country": "Japan",
+        "city": "Tokyo"
+      }
+    }
+  },
+  {
+    "id": "FB054",
+    "file": "054-black-tailored-trousers-denim-everyday-striped.png",
+    "source": "Project-generated CC0 synthetic fixture",
+    "expected": {
+      "garment_type": [
+        "Trousers"
+      ],
+      "style": [
+        "Tailored"
+      ],
+      "material": [
+        "Denim"
+      ],
+      "color_palette": [
+        "Black"
+      ],
+      "pattern": [
+        "Striped"
+      ],
+      "occasion": [
+        "Everyday"
+      ],
+      "location_context": {
+        "continent": "Africa",
+        "country": "Nigeria",
+        "city": "Lagos"
+      }
+    }
+  },
+  {
+    "id": "FB055",
+    "file": "055-cream-romantic-trousers-wool-occasion-solid.png",
+    "source": "Project-generated CC0 synthetic fixture",
+    "expected": {
+      "garment_type": [
+        "Trousers"
+      ],
+      "style": [
+        "Romantic"
+      ],
+      "material": [
+        "Wool"
+      ],
+      "color_palette": [
+        "Cream"
+      ],
+      "pattern": [
+        "Solid"
+      ],
+      "occasion": [
+        "Occasion"
+      ],
+      "location_context": {
+        "continent": "North America",
+        "country": "United States",
+        "city": "New York"
+      }
+    }
+  },
+  {
+    "id": "FB056",
+    "file": "056-pink-utility-trousers-silk-evening-solid.png",
+    "source": "Project-generated CC0 synthetic fixture",
+    "expected": {
+      "garment_type": [
+        "Trousers"
+      ],
+      "style": [
+        "Utility"
+      ],
+      "material": [
+        "Silk"
+      ],
+      "color_palette": [
+        "Pink"
+      ],
+      "pattern": [
+        "Solid"
+      ],
+      "occasion": [
+        "Evening"
+      ],
+      "location_context": {
+        "continent": "Europe",
+        "country": "Italy",
+        "city": "Milan"
+      }
+    }
+  },
+  {
+    "id": "FB057",
+    "file": "057-orange-artisanal-trousers-linen-workwear-striped.png",
+    "source": "Project-generated CC0 synthetic fixture",
+    "expected": {
+      "garment_type": [
+        "Trousers"
+      ],
+      "style": [
+        "Artisanal"
+      ],
+      "material": [
+        "Linen"
+      ],
+      "color_palette": [
+        "Orange"
+      ],
+      "pattern": [
+        "Striped"
+      ],
+      "occasion": [
+        "Workwear"
+      ],
+      "location_context": {
+        "continent": "South America",
+        "country": "Brazil",
+        "city": "São Paulo"
+      }
+    }
+  },
+  {
+    "id": "FB058",
+    "file": "058-purple-minimal-trousers-leather-travel-solid.png",
+    "source": "Project-generated CC0 synthetic fixture",
+    "expected": {
+      "garment_type": [
+        "Trousers"
+      ],
+      "style": [
+        "Minimal"
+      ],
+      "material": [
+        "Leather"
+      ],
+      "color_palette": [
+        "Purple"
+      ],
+      "pattern": [
+        "Solid"
+      ],
+      "occasion": [
+        "Travel"
+      ],
+      "location_context": {
+        "continent": "Europe",
+        "country": "France",
+        "city": "Paris"
+      }
+    }
+  },
+  {
+    "id": "FB059",
+    "file": "059-yellow-streetwear-trousers-cotton-everyday-solid.png",
+    "source": "Project-generated CC0 synthetic fixture",
+    "expected": {
+      "garment_type": [
+        "Trousers"
+      ],
+      "style": [
+        "Streetwear"
+      ],
+      "material": [
+        "Cotton"
+      ],
+      "color_palette": [
+        "Yellow"
+      ],
+      "pattern": [
+        "Solid"
+      ],
+      "occasion": [
+        "Everyday"
+      ],
+      "location_context": {
+        "continent": "Asia",
+        "country": "Japan",
+        "city": "Tokyo"
+      }
+    }
+  },
+  {
+    "id": "FB060",
+    "file": "060-navy-tailored-trousers-denim-occasion-striped.png",
+    "source": "Project-generated CC0 synthetic fixture",
+    "expected": {
+      "garment_type": [
+        "Trousers"
+      ],
+      "style": [
+        "Tailored"
+      ],
+      "material": [
+        "Denim"
+      ],
+      "color_palette": [
+        "Navy"
+      ],
+      "pattern": [
+        "Striped"
+      ],
+      "occasion": [
+        "Occasion"
+      ],
+      "location_context": {
+        "continent": "Africa",
+        "country": "Nigeria",
+        "city": "Lagos"
+      }
+    }
+  }
+]
+
