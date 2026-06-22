@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+data/*.db
+data/uploads/*
+!data/uploads/.gitkeep
+.env
+eval/images/*
+!eval/images/.gitkeep
+eval/report.json
+
