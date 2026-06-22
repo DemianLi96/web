@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="AI-assisted fashion inspiration archive">
+  <title>Threadline — Inspiration archive</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar" aria-label="Library filters">
+      <a class="brand" href="/" aria-label="Threadline home">
+        <span class="brand-mark" aria-hidden="true">T</span>
+        <span>Threadline</span>
+      </a>
+      <p class="eyebrow">FIELD LIBRARY</p>
+      <div class="filter-heading">
+        <h2>Refine</h2>
+        <button class="text-button" id="clearFilters" type="button">Clear</button>
+      </div>
+      <div id="filters" class="filters"></div>
+      <div class="sidebar-note">
+        <span class="pulse" aria-hidden="true"></span>
+        <div><strong>AI-assisted</strong><br><span id="modelLabel">Checking model…</span></div>
+      </div>
+    </aside>
+
+    <main>
+      <header class="topbar">
+        <button class="icon-button mobile-only" id="filterToggle" type="button" aria-label="Open filters">☷</button>
+        <label class="search-box">
+          <span aria-hidden="true">⌕</span>
+          <input id="searchInput" type="search" placeholder="Search “embroidered neckline” or “artisan market”" autocomplete="off">
+          <kbd>⌘ K</kbd>
+        </label>
+        <button class="primary-button" id="openUpload" type="button"><span aria-hidden="true">＋</span> Add inspiration</button>
+      </header>
+
+      <section class="content">
+        <div class="hero-row">
+          <div>
+            <p class="eyebrow">CURATED INSPIRATION</p>
+            <h1>Your visual field notes,<br><em>ready to rediscover.</em></h1>
+          </div>
+          <p class="hero-copy">A searchable archive of silhouettes, textures, palettes, and the places that sparked them.</p>
+        </div>
+        <div class="library-heading">
+          <p><strong id="resultCount">0</strong> references</p>
+          <div id="activeFilters" class="active-filters" aria-live="polite"></div>
+        </div>
+        <div id="notice" class="notice" role="status" hidden></div>
+        <div id="gallery" class="gallery" aria-live="polite"></div>
+        <div id="emptyState" class="empty-state" hidden>
+          <span aria-hidden="true">◇</span>
+          <h2>No references found</h2>
+          <p>Try a broader phrase or clear one of your filters.</p>
+          <button class="secondary-button" type="button" id="emptyClear">Clear search & filters</button>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <dialog id="uploadDialog" class="modal">
+    <form id="uploadForm" method="dialog">
+      <div class="modal-header">
+        <div><p class="eyebrow">NEW REFERENCE</p><h2>Add inspiration</h2></div>
+        <button class="icon-button close-dialog" type="button" aria-label="Close">×</button>
+      </div>
+      <label id="dropzone" class="dropzone">
+        <input id="imageInput" name="image" type="file" accept="image/jpeg,image/png,image/webp,image/gif" required>
+        <span class="upload-glyph" aria-hidden="true">↥</span>
+        <strong id="fileLabel">Drop a garment photo here</strong>
+        <small>or click to browse · JPEG, PNG, WebP or GIF · max 10 MB</small>
+        <img id="uploadPreview" alt="Selected image preview" hidden>
+      </label>
+      <div class="form-grid">
+        <label><span>Designer</span><input name="designer" placeholder="Maya Chen"></label>
+        <label><span>Captured on</span><input name="captured_at" type="date"></label>
+        <label><span>Continent</span><input name="continent" placeholder="Europe"></label>
+        <label><span>Country</span><input name="country" placeholder="France"></label>
+        <label class="span-two"><span>City</span><input name="city" placeholder="Paris"></label>
+      </div>
+      <p class="form-hint">The model generates a description and structured fashion attributes. Location is user-supplied context, never guessed.</p>
+      <div class="modal-actions">
+        <button class="secondary-button close-dialog" type="button">Cancel</button>
+        <button class="primary-button" type="submit" id="uploadSubmit"><span class="button-label">Classify & add</span><span class="spinner" hidden></span></button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="detailDialog" class="modal detail-modal">
+    <div id="detailContent"></div>
+  </dialog>
+
+  <template id="skeletonTemplate">
+    <article class="card skeleton-card"><div class="skeleton image"></div><div class="skeleton line wide"></div><div class="skeleton line"></div></article>
+  </template>
+  <script src="/static/app.js" defer></script>
+</body>
+</html>
+
